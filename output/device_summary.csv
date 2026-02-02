@@ -1,0 +1,6 @@
+device,avg_utilization,max_utilization,error_count
+core-sw1,58.75,62,0
+core-sw2,37.5,40,0
+edge-r1,52.125,80,8
+edge-r2,47.5,50,0
+fw1,91.0,95,2

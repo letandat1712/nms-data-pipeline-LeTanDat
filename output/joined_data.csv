@@ -1,0 +1,16 @@
+ts,device,site,vendor,role,ifName,util_in,util_out,oper_status,syslog_severity,syslog_msg
+2025-01-15T08:00:00Z,edge-r1,SITE-A,Cisco,router,gi0/1,67,45,1,ERROR,Interface gi0/2 down
+2025-01-15T08:00:00Z,edge-r1,SITE-A,Cisco,router,gi0/1,67,45,1,ERROR,BGP session flapping
+2025-01-15T08:00:00Z,edge-r1,SITE-A,Cisco,router,gi0/2,12,78,2,ERROR,Interface gi0/2 down
+2025-01-15T08:00:00Z,edge-r1,SITE-A,Cisco,router,gi0/2,12,78,2,ERROR,BGP session flapping
+2025-01-15T08:00:00Z,core-sw1,SITE-B,Arista,switch,et1,55,60,1,,
+2025-01-15T08:05:00Z,edge-r1,SITE-A,Cisco,router,gi0/1,72,48,1,ERROR,Interface gi0/2 down
+2025-01-15T08:05:00Z,edge-r1,SITE-A,Cisco,router,gi0/1,72,48,1,ERROR,BGP session flapping
+2025-01-15T08:05:00Z,edge-r1,SITE-A,Cisco,router,gi0/2,15,80,2,ERROR,Interface gi0/2 down
+2025-01-15T08:05:00Z,edge-r1,SITE-A,Cisco,router,gi0/2,15,80,2,ERROR,BGP session flapping
+2025-01-15T08:05:00Z,fw1,DC1,Fortinet,firewall,port1,88,92,1,WARN,High CPU detected
+2025-01-15T08:05:00Z,fw1,DC1,Fortinet,firewall,port1,88,92,1,ERROR,Memory threshold exceeded
+2025-01-15T08:10:00Z,core-sw1,SITE-B,Arista,switch,et1,58,62,1,INFO,Configuration updated
+2025-01-15T08:10:00Z,edge-r2,SITE-A,Cisco,router,gi0/1,45,50,1,,
+2025-01-15T08:15:00Z,fw1,DC1,Fortinet,firewall,port1,91,95,1,ERROR,Connection timeout
+2025-01-15T08:15:00Z,core-sw2,SITE-B,Arista,switch,et1,35,40,1,INFO,Link up on et1

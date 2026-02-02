@@ -1,0 +1,7 @@
+ts,device,ifName,util_in,util_out,admin_status,oper_status,reason,source
+2025-01-15T08:20:00Z,unknown-device,gi0/1,50,50,1,1,Device not in inventory,interface_stats
+2025-01-15T08:25:00Z,edge-r1,gi0/1,150,48,1,1,util_in not numeric or out of range 0-100,interface_stats
+2025-01-15T08:30:00Z,edge-r1,gi0/1,abc,def,1,1,util_in not numeric or out of range 0-100,interface_stats
+2025-01-15T08:30:00Z,edge-r1,gi0/1,abc,def,1,1,util_out not numeric or out of range 0-100,interface_stats
+invalid-timestamp,edge-r1,gi0/1,50,50,1,1,Invalid timestamp format,interface_stats
+2025-01-15T08:35:00Z,edge-r1,gi0/1,50,50,1,5,"oper_status not in {1, 2}",interface_stats

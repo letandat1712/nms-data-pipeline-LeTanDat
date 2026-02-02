@@ -1,0 +1,6 @@
+device,interface,util_in,util_out,max_utilization,timestamp
+fw1,port1,91,95,95,2025-01-15T08:15:00Z
+fw1,port1,88,92,92,2025-01-15T08:05:00Z
+fw1,port1,88,92,92,2025-01-15T08:05:00Z
+edge-r1,gi0/2,15,80,80,2025-01-15T08:05:00Z
+edge-r1,gi0/2,15,80,80,2025-01-15T08:05:00Z
